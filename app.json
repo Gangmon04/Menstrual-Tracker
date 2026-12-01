@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Menstrual Tracker",
+    "slug": "cycle-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF6F3",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FBF6F3"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cycletracker.menstrual"
+    },
+    "android": {
+      "package": "com.cycletracker.menstrual",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FBF6F3"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#B4415E"
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Menstrual Tracker to unlock with Face ID."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cdac570f-ad04-4b0a-aa1a-f5f4a5b6afe9"
+      }
+    },
+    "owner": "gangade"
+  }
+}
